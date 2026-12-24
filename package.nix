@@ -59,7 +59,7 @@
 }:
 
 let
-  version = "2.25.8";
+  version = "2.26.9";
 
   runtimeTools = [
     acl
@@ -108,7 +108,7 @@ stdenv.mkDerivation {
 
   src = fetchurl {
     url = "https://github.com/Windscribe/Desktop-App/releases/download/v${version}/windscribe_${version}_amd64.deb";
-    hash = "sha256-JYkLk1dsdTOF5UlUj2DdJ9Jwdo0EfRzSwPpVBhnQ5ks=";
+    hash = "sha256-lcnCJ4q87NXdA3CoVGWSenUuTGAaVi5cscepvbvYijc=";
   };
 
   nativeBuildInputs = [
